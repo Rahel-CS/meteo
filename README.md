@@ -29,6 +29,11 @@ meteo/
 └── .gitattributes
 ```
 
+## Live Demo
+Visit the application:
+
+https://meteo-rahelweatherapp.netlify.app/
+
 ## GitHub Repository
 
 [View Meteo Weather App on GitHub](https://github.com/Rahel-CS/meteo)
